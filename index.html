@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Affiliate Blog</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    .section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111827;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
+    }
+
+    .links a {
+      display: block;
+      margin: 10px 0;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .btn, .btn-primary {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .btn {
+      background: #38bdf8;
+      color: black;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      color: black;
+      font-weight: bold;
+    }
+
+    .email-box input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    .email-box button {
+      padding: 10px 15px;
+      border: none;
+      background: #38bdf8;
+      color: black;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .final-cta {
+      background: radial-gradient(circle, #1e293b, #0f172a);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO (simpel gehouden) -->
+<header class="section">
+  <h1>AI Affiliate Blog</h1>
+  <p>Bouw een online inkomen met AI & affiliate marketing</p>
+</header>
+
+<main>
+
+<!-- PAIN -->
+<section class="section">
+  <h2>Waarom mensen falen</h2>
+  <div class="grid">
+    <div class="card">❌ Geen niche</div>
+    <div class="card">❌ Geen SEO</div>
+    <div class="card">❌ Geen AI workflows</div>
+    <div class="card">❌ Geen strategie</div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="section">
+  <h2>AI Affiliate System</h2>
+  <div class="grid">
+    <div class="card">🤖 AI content</div>
+    <div class="card">🔍 SEO</div>
+    <div class="card">💰 Affiliate marketing</div>
+    <div class="card">⚙️ Automation</div>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+  <h2>Start hier</h2>
+  <div class="links">
+    <a href="#">Wat is AI Affiliate Marketing?</a>
+    <a href="#">Beste AI Tools</a>
+    <a href="#">ChatGPT SEO Guide</a>
+  </div>
+</section>
+
+<!-- MONEY -->
+<section class="section">
+  <h2>Beste AI Tools</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>ChatGPT</h3>
+      <p>AI voor SEO & content</p>
+      <a class="btn" href="#">Bekijk</a>
+    </div>
+  </div>
+</section>
+
+<!-- EMAIL -->
+<section class="section">
+  <h2>Gratis Blueprint</h2>
+
+  <div class="email-box">
+    <input type="email" id="emailInput" placeholder="Jouw email">
+    <button id="emailBtn">Download</button>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section final-cta">
+  <h2>Start vandaag</h2>
+  <a href="#" class="btn-primary">Begin Nu</a>
+</section>
+
+</main>
+
+<footer class="section">
+  <p>© 2026 AI Affiliate Blog</p>
+</footer>
+
+<script>
+document.getElementById("emailBtn").addEventListener("click", function () {
+  const email = document.getElementById("emailInput").value;
+
+  if (!email.includes("@")) {
+    alert("Voer een geldig emailadres in");
+    return;
+  }
+
+  alert("Bedankt! Email: " + email);
+});
+</script>
+
+</body>
+</html>
