@@ -1,183 +1,284 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
-  <meta charset="UTF-8">
-  <title>AI Affiliate Blog</title>
 
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: white;
-    }
+    <!-- ===================================================== -->
+    <!-- BASIC SEO -->
+    <!-- ===================================================== -->
 
-    .section {
-      padding: 80px 20px;
-      max-width: 1100px;
-      margin: auto;
-      text-align: center;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    h2 {
-      font-size: 32px;
-      margin-bottom: 30px;
-    }
+    <title>AI Affiliate Hub | AI Tools, SEO & Affiliate Marketing</title>
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+    <meta name="description"
+        content="Leer AI gebruiken voor SEO, Affiliate Marketing en Online Inkomen. Reviews, tutorials, AI tools en stap-voor-stap gidsen voor beginners.">
 
-    .card {
-      background: #111827;
-      padding: 20px;
-      border-radius: 12px;
-      transition: 0.2s;
-    }
+    <meta name="keywords"
+        content="AI, Affiliate Marketing, SEO, ChatGPT, AI Tools, ClickBank, Digital Marketing">
 
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
-    }
+    <meta name="author" content="AI Affiliate Hub">
 
-    .links a {
-      display: block;
-      margin: 10px 0;
-      color: #38bdf8;
-      text-decoration: none;
-    }
+    <meta name="robots" content="index, follow">
 
-    .btn, .btn-primary {
-      display: inline-block;
-      padding: 10px 16px;
-      border-radius: 8px;
-      text-decoration: none;
-      margin-top: 10px;
-    }
+    <!-- ===================================================== -->
+    <!-- OPEN GRAPH -->
+    <!-- ===================================================== -->
 
-    .btn {
-      background: #38bdf8;
-      color: black;
-    }
+    <meta property="og:title" content="AI Affiliate Hub">
 
-    .btn-primary {
-      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
-      color: black;
-      font-weight: bold;
-    }
+    <meta property="og:description"
+        content="Bouw een online inkomen met AI, SEO en Affiliate Marketing.">
 
-    .email-box input {
-      padding: 10px;
-      width: 250px;
-      border-radius: 8px;
-      border: none;
-    }
+    <meta property="og:type" content="website">
 
-    .email-box button {
-      padding: 10px 15px;
-      border: none;
-      background: #38bdf8;
-      color: black;
-      border-radius: 8px;
-      cursor: pointer;
-    }
+    <meta property="og:image" content="assets/images/og-image.jpg">
 
-    .final-cta {
-      background: radial-gradient(circle, #1e293b, #0f172a);
-    }
-  </style>
+    <!-- ===================================================== -->
+    <!-- FAVICON -->
+    <!-- ===================================================== -->
+
+    <link rel="icon" href="assets/images/favicon.ico">
+
+    <!-- ===================================================== -->
+    <!-- GOOGLE FONTS -->
+    <!-- ===================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===================================================== -->
+    <!-- CSS -->
+    <!-- ===================================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-<!-- HERO (simpel gehouden) -->
-<header class="section">
-  <h1>AI Affiliate Blog</h1>
-  <p>Bouw een online inkomen met AI & affiliate marketing</p>
+<!-- ===================================================== -->
+<!-- NAVBAR -->
+<!-- ===================================================== -->
+
+<header class="navbar">
+
+    <div class="container navbar-container">
+
+        <!-- Logo -->
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">🤖</span>
+
+            <span class="logo-text">
+
+                AI Affiliate Hub
+
+            </span>
+
+        </a>
+
+        <!-- Navigation -->
+
+        <nav class="nav-menu" id="navMenu">
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="blog/index.html">Blog</a></li>
+
+                <li><a href="categories/index.html">Categories</a></li>
+
+                <li><a href="best-ai-tools.html">AI Tools</a></li>
+
+                <li><a href="resources.html">Resources</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Right Side -->
+
+        <div class="nav-right">
+
+            <!-- Search -->
+
+            <form class="search-box">
+
+                <input
+                    type="search"
+                    placeholder="Search articles..."
+                    aria-label="Search">
+
+                <button type="submit">
+
+                    🔍
+
+                </button>
+
+            </form>
+
+            <!-- CTA -->
+
+            <a href="start-here.html" class="btn btn-primary">
+
+                Start Here
+
+            </a>
+
+            <!-- Mobile Menu -->
+
+            <button
+                class="hamburger"
+                id="hamburger"
+                aria-label="Open menu">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </div>
+
 </header>
 
-<main>
+<!-- ===================================================== -->
+<!-- HERO -->
+<!-- ===================================================== -->
 
-<!-- PAIN -->
-<section class="section">
-  <h2>Waarom mensen falen</h2>
-  <div class="grid">
-    <div class="card">❌ Geen niche</div>
-    <div class="card">❌ Geen SEO</div>
-    <div class="card">❌ Geen AI workflows</div>
-    <div class="card">❌ Geen strategie</div>
-  </div>
-</section>
+<section class="hero">
 
-<!-- VALUE -->
-<section class="section">
-  <h2>AI Affiliate System</h2>
-  <div class="grid">
-    <div class="card">🤖 AI content</div>
-    <div class="card">🔍 SEO</div>
-    <div class="card">💰 Affiliate marketing</div>
-    <div class="card">⚙️ Automation</div>
-  </div>
-</section>
+    <div class="container hero-container">
 
-<!-- CONTENT -->
-<section class="section">
-  <h2>Start hier</h2>
-  <div class="links">
-    <a href="#">Wat is AI Affiliate Marketing?</a>
-    <a href="#">Beste AI Tools</a>
-    <a href="#">ChatGPT SEO Guide</a>
-  </div>
-</section>
+        <!-- LEFT -->
 
-<!-- MONEY -->
-<section class="section">
-  <h2>Beste AI Tools</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>ChatGPT</h3>
-      <p>AI voor SEO & content</p>
-      <a class="btn" href="#">Bekijk</a>
+        <div class="hero-left">
+
+            <span class="hero-badge">
+
+                🚀 AI • SEO • Affiliate Marketing
+
+            </span>
+
+            <h1>
+
+                Bouw een
+                <span>Online Inkomen</span>
+                met AI & Affiliate Marketing
+
+            </h1>
+
+            <p>
+
+                Leer hoe beginners AI gebruiken om
+                websites te bouwen,
+                hoger te ranken in Google,
+                waardevolle content te schrijven
+                en digitale producten te promoten.
+
+            </p>
+
+            <!-- CTA -->
+
+            <div class="hero-buttons">
+
+                <a href="start-here.html"
+                    class="btn btn-primary">
+
+                    🚀 Start Gratis
+
+                </a>
+
+                <a href="best-ai-tools.html"
+                    class="btn btn-secondary">
+
+                    Bekijk AI Tools
+
+                </a>
+
+            </div>
+
+            <!-- Trust -->
+
+            <div class="hero-trust">
+
+                <div>
+
+                    ⭐ Beginner Friendly
+
+                </div>
+
+                <div>
+
+                    📈 SEO Focused
+
+                </div>
+
+                <div>
+
+                    💰 Affiliate Ready
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="hero-right">
+
+            <div class="hero-card">
+
+                <h3>
+
+                    AI Success Blueprint
+
+                </h3>
+
+                <ul>
+
+                    <li>✅ Kies een winstgevende niche</li>
+
+                    <li>✅ Bouw een SEO website</li>
+
+                    <li>✅ Schrijf sneller met AI</li>
+
+                    <li>✅ Promoot affiliate producten</li>
+
+                    <li>✅ Bouw passief inkomen op</li>
+
+                </ul>
+
+                <a href="start-here.html"
+                    class="btn btn-primary">
+
+                    Download Gratis
+
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
-  </div>
+
 </section>
 
-<!-- EMAIL -->
-<section class="section">
-  <h2>Gratis Blueprint</h2>
+<!-- ===================================================== -->
+<!-- MAIN START -->
+<!-- ===================================================== -->
 
-  <div class="email-box">
-    <input type="email" id="emailInput" placeholder="Jouw email">
-    <button id="emailBtn">Download</button>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="section final-cta">
-  <h2>Start vandaag</h2>
-  <a href="#" class="btn-primary">Begin Nu</a>
-</section>
-
-</main>
-
-<footer class="section">
-  <p>© 2026 AI Affiliate Blog</p>
-</footer>
-
-<script>
-document.getElementById("emailBtn").addEventListener("click", function () {
-  const email = document.getElementById("emailInput").value;
-
-  if (!email.includes("@")) {
-    alert("Voer een geldig emailadres in");
-    return;
-  }
-
-  alert("Bedankt! Email: " + email);
-});
-</script>
-
-</body>
-</html>
+<main>
