@@ -128,10 +128,12 @@ p {
     text-decoration: none;
 }
 
-.nav-menu ul {
+.nav-menu.active ul{
+
     display: flex;
-    list-style: none;
-    gap: 20px;
+    flex-direction: column;
+    gap:20px;
+
 }
 
 .nav-menu a {
@@ -262,7 +264,7 @@ p {
     }
 
     .nav-menu ul {
-        display: none;
+        display: flex;
     }
 }
 
@@ -579,13 +581,13 @@ footer {
 
 .hero::before {
     content: "";
-    position: absolute;
+    position: relative;
     width: 600px;
     height: 600px;
     background: radial-gradient(circle, rgba(56,189,248,0.2), transparent);
     top: -200px;
     right: -200px;
-    z-index: 0;
+    z-index: 1;
 }
 
 .hero-container {
@@ -623,12 +625,12 @@ footer {
    28. SCROLL REVEAL EFFECT
 ========================================================= */
 
-.reveal {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: all 0.6s ease;
-}
+.reveal{
 
+    opacity:1;
+    transform:none;
+
+}
 .reveal.active {
     opacity: 1;
     transform: translateY(0);
